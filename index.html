@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head><title>CLASS</title></head>
+    <body>
+    <h2>Javascript class</h2>
+    <p>How to use java script class</p>
+    <p id="student 1">
+    </p>
+    <p id="student2"></p>
+    <script>
+        class student{
+            constructor(name,year){
+                this.name=name;
+                this.year=year;
+            }
+            age(){
+                let date=new Date();
+                return date.getFullYear() - this.year;
+            }
+                }
+                student1 = new student("Aadya",2025 );
+                document.getElementById("student1").innerHTML = "My name is "+ student1.name +".I born in"+ student1.year +"And my age is "+ student1.age()
+                student2 = newstudent("Sneha",2026);
+                document.getElementById("student2").innerHTML = 
+                "My name is" +student2.name +".I was born in"+ student2.year+"And my is age is "+student2.age();
+                 </script>
+                 <h2>Java script class inheritence</h2>
+                 <p>USe this</p>
+                 <p>Use everything</p>
+                 <p id="details"></p>
+                 <script>
+                    class Car{
+                        constructor(brand){
+                            this.carname = brand;
+                        }
+                        present(){
+                            return'I have a'+this.carname;
+                        }
+                    }
+                    class Model extends Car{
+                        constructor(brand,mod){
+                            super(brand);
+                            this.model=mod;
+                        }
+                        show(){
+                            return this.present()+',it is a'+this.model;
+                        }
+                    }
+                    let myCar = newModel("Ford","Mustang");
+                    document.getElementById("details").innerHTML=myCar.show();
+                 </script>
+                 <p>Satic keywords</p>
+                 <p id="hello"></p>
+                 <p id="hi"></p>
+                 <p id="welcome"></p>
+                 <script>
+                    class Student{
+                        constructor(name){
+                            this.studentname = name;
+                        }
+                        static hello(){
+                            return"Hello!!";
+                        }
+                        static welcome(x){
+                            return "welcome"+x.studentname;
+                        }
+                        hi(){
+                            return"Hi"+ this.studentname;
+                        }
+                    }
+                    myname= new Student("Alysa");
+                    documen=t.getElementById("hello").innerHTML=Student.hello();
+                    document.getElementById("hi").innerHTML =myname.hi();
+                    document.getElementById("welcome").innerHTML = Student.weolcome(myname);
+                 </script>
+    </body>
+</html>
